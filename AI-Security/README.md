@@ -6,10 +6,10 @@ A collection of technical articles, security analyses and hands-on research cove
 
 Exploring prompt injection attack techniques, instruction manipulation, black-box prompt hacking and security weaknesses in LLM-based applications.
 
-- [Prompt Injection: Input-Based Security Vulnerabilities in Large Language Models](LINK)
-- [The Road to Advanced Prompt Hacking: Black-Box Prompt Hacking Techniques (Part 1)](LINK)
-- [How Prompts Break Systems: A Practical Analysis of LLM Defense Architecture](LINK)
-- [What's Changed in the OWASP Top 10 for LLM Applications 2026?](LINK)
+- [Prompt Injection: Input-Based Security Vulnerabilities in Large Language Models](https://medium.com/meetcyber/prompt-injection-input-based-security-vulnerabilities-in-large-language-models-ee2c759644cc)
+- [The Road to Advanced Prompt Hacking: Black-Box Prompt Hacking Techniques (Part 1)](https://medium.com/@irembezci/the-road-to-advanced-prompt-hacking-black-box-prompt-hacking-techniques-part-1-1cd89cfe5e90)
+- [How Prompts Break Systems: A Practical Analysis of LLM Defense Architecture](https://medium.com/bugbountywriteup/how-prompts-break-systems-a-practical-analysis-of-llm-defense-architecture-deff67a81bd2)
+- [What's Changed in the OWASP Top 10 for LLM Applications 2026?](https://medium.com/@irembezci/whats-changed-in-the-owasp-top-10-for-llm-applications-2026-88a5c43eacee)
 
 ## LLM Application Security
 
