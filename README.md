@@ -2,7 +2,6 @@
 
 A collection of security research, hands-on labs, technical write-ups and projects covering AI security, web security and Active Directory.
 
----
 
 ## AI Security
 
@@ -16,7 +15,6 @@ Research and hands-on work covering LLM security, AI red teaming, RAG security a
 
 [View all AI Security research →](./AI-Security/README.md)
 
----
 
 ## Web Security
 
@@ -24,13 +22,12 @@ Web application security testing, vulnerability analysis and hands-on research.
 
 ### Featured
 
-- [Project / Write-up 1](LINK) — Short description.
+- [Understanding SSRF: Concepts, Patterns and Practical Exploitation](LINK) — Practical analysis of SSRF, including input manipulation, weak deny-list filtering and path normalization bypass in a TryHackMe lab.
 - [Project / Write-up 2](LINK) — Short description.
 - [Project / Write-up 3](LINK) — Short description.
 
 [View all Web Security research →](./Web-Security/README.md)
 
----
 
 ## Active Directory
 
