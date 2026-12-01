@@ -35,7 +35,7 @@ Hands-on Active Directory security labs, enumeration, attack paths and privilege
 
 ### Featured
 
-- [Lab / Write-up 1](LINK) — Short description.
+- [Millennium – Active Directory Compromise](https://github.com/irembezci/HackSmarter/blob/main/Active-Directory-Pentesting/Millennium-AD-Compromise.md) — ADWS-based enumeration, BloodHound attack-path analysis, Shadow Credentials abuse and Kerberos-based privilege escalation investigation.
 - [Lab / Write-up 2](LINK) — Short description.
 - [Lab / Write-up 3](LINK) — Short description.
 
