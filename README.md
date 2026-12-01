@@ -23,7 +23,7 @@ Web application security testing, vulnerability analysis and hands-on research.
 ### Featured
 
 - [Understanding SSRF: Concepts, Patterns and Practical Exploitation](https://medium.com/bugbountywriteup/understanding-ssrf-concepts-patterns-and-practical-exploitation-6cb029768f03) — Practical analysis of SSRF, including input manipulation, weak deny-list filtering and path normalization bypass in a TryHackMe lab.
-- [Project / Write-up 2](LINK) — Short description.
+- [Hunter – Username Enumeration via Response Timing](https://github.com/irembezci/HackSmarter/blob/main/Web-App-Pentesting/Hunter-Username-Enumeration-via-Response-Timing.md) — Identified a valid username by analyzing response-time differences in a password reset endpoint using FFUF.
 - [Project / Write-up 3](LINK) — Short description.
 
 [View all Web Security →](./Web-Security/README.md)
