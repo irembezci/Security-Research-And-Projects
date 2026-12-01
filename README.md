@@ -1,1 +1,45 @@
-# security-labs-and-research
+# Security Research & Projects
+
+A collection of security research, hands-on labs, technical write-ups and projects covering AI security, web security and Active Directory.
+
+---
+
+## AI Security
+
+Research and hands-on work covering LLM security, AI red teaming, RAG security and AI agent security.
+
+### Featured
+
+- [Tool Extraction from Thingularity: Breaking Through a Shopping Assistant's Agent Defenses](https://medium.com/bugbountywriteup/tool-extraction-from-thingularity-breaking-through-a-shopping-assistants-agent-defenses-233b194da53d) — Analysis of agent tool exposure and extraction of tool definitions and parameter schemas.
+- [Inside LLM + External Data: Poisoning the TechCorp Knowledge Base](https://medium.com/bugbountywriteup/inside-llm-external-data-poisoning-the-techcorp-knowledge-base-part-3-535012580b38) — Analysis of knowledge base poisoning risks in RAG-based systems.
+- [Insecure Output Handling: Exploiting XSS in LLM Applications)](https://medium.com/bugbountywriteup/insecure-output-handling-exploiting-xss-in-llm-applications-part-1-ad8b992f7e42) — Demonstrates the intersection of LLM application security and traditional web vulnerabilities through XSS exploitation.
+
+[View all AI Security research →](./AI-Security/README.md)
+
+---
+
+## Web Security
+
+Web application security testing, vulnerability analysis and hands-on research.
+
+### Featured
+
+- [Project / Write-up 1](LINK) — Short description.
+- [Project / Write-up 2](LINK) — Short description.
+- [Project / Write-up 3](LINK) — Short description.
+
+[View all Web Security research →](./Web-Security/README.md)
+
+---
+
+## Active Directory
+
+Hands-on Active Directory security labs, enumeration, attack paths and privilege escalation.
+
+### Featured
+
+- [Lab / Write-up 1](LINK) — Short description.
+- [Lab / Write-up 2](LINK) — Short description.
+- [Lab / Write-up 3](LINK) — Short description.
+
+[View all Active Directory labs →](./Active-Directory/README.md)
