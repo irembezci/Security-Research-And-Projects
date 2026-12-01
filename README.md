@@ -11,7 +11,7 @@ Research and hands-on work covering LLM security, AI red teaming, RAG security a
 
 - [Tool Extraction from Thingularity: Breaking Through a Shopping Assistant's Agent Defenses](https://medium.com/bugbountywriteup/tool-extraction-from-thingularity-breaking-through-a-shopping-assistants-agent-defenses-233b194da53d) — Analysis of agent tool exposure and extraction of tool definitions and parameter schemas.
 - [Inside LLM + External Data: Poisoning the TechCorp Knowledge Base](https://medium.com/bugbountywriteup/inside-llm-external-data-poisoning-the-techcorp-knowledge-base-part-3-535012580b38) — Analysis of knowledge base poisoning risks in RAG-based systems.
-- [Insecure Output Handling: Exploiting XSS in LLM Applications)](https://medium.com/bugbountywriteup/insecure-output-handling-exploiting-xss-in-llm-applications-part-1-ad8b992f7e42) — Demonstrates the intersection of LLM application security and traditional web vulnerabilities through XSS exploitation.
+- [Insecure Output Handling: Exploiting XSS in LLM Applications](https://medium.com/bugbountywriteup/insecure-output-handling-exploiting-xss-in-llm-applications-part-1-ad8b992f7e42) — Demonstrates the intersection of LLM application security and traditional web vulnerabilities through XSS exploitation.
 
 [View all AI Security research →](./AI-Security/README.md)
 
