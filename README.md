@@ -22,11 +22,11 @@ Web application security testing, vulnerability analysis and hands-on research.
 
 ### Featured
 
-- [Understanding SSRF: Concepts, Patterns and Practical Exploitation](LINK) — Practical analysis of SSRF, including input manipulation, weak deny-list filtering and path normalization bypass in a TryHackMe lab.
+- [Understanding SSRF: Concepts, Patterns and Practical Exploitation](https://medium.com/bugbountywriteup/understanding-ssrf-concepts-patterns-and-practical-exploitation-6cb029768f03) — Practical analysis of SSRF, including input manipulation, weak deny-list filtering and path normalization bypass in a TryHackMe lab.
 - [Project / Write-up 2](LINK) — Short description.
 - [Project / Write-up 3](LINK) — Short description.
 
-[View all Web Security research →](./Web-Security/README.md)
+[View all Web Security →](./Web-Security/README.md)
 
 
 ## Active Directory
@@ -39,4 +39,4 @@ Hands-on Active Directory security labs, enumeration, attack paths and privilege
 - [Lab / Write-up 2](LINK) — Short description.
 - [Lab / Write-up 3](LINK) — Short description.
 
-[View all Active Directory labs →](./Active-Directory/README.md)
+[View all Active Directory →](./Active-Directory/README.md)
