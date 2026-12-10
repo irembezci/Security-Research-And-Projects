@@ -37,6 +37,6 @@ Hands-on Active Directory security labs, enumeration, attack paths and privilege
 
 - [Millennium – Active Directory Compromise](https://github.com/irembezci/HackSmarter/blob/main/Active-Directory-Pentesting/Millennium-AD-Compromise.md) — ADWS-based enumeration, BloodHound attack-path analysis, Shadow Credentials abuse and Kerberos-based privilege escalation investigation.
 - [Martini AD (Hack Smarter Labs): Active Directory Domain Compromise](https://medium.com/@irembezci/martini-ad-hack-smarter-labs-active-directory-domain-compromise-1505b7a6192c?postPublishedType=initial) — An Active Directory penetration testing walkthrough demonstrating SMB enumeration, credential discovery, Kerberoasting, privilege escalation and NTDS hash extraction.
-- [Lab / Write-up 3](LINK) — Short description.
+- [Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)](https://medium.com/@irembezci/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d) — A hands-on Active Directory assessment covering SMB enumeration, Kerberoasting, BloodHound analysis and ACL abuse to identify privilege escalation paths.
 
 [View all Active Directory →](./Active-Directory/README.md)
