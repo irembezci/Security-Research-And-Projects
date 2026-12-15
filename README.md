@@ -40,3 +40,15 @@ Hands-on Active Directory security labs, enumeration, attack paths and privilege
 - [Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)](https://medium.com/@irembezci/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d) — A hands-on Active Directory assessment covering SMB enumeration, Kerberoasting, BloodHound analysis and ACL abuse to identify privilege escalation paths.
 
 [View all Active Directory →](./Active-Directory/README.md)
+
+## Cybersecurity Awareness
+
+Research-driven cybersecurity awareness and digital safety initiatives, combining audience research, behavioral insights, strategic communication and digital education.
+
+### Featured
+
+- [Siber Adımlar – Cybersecurity Awareness Project](https://github.com/irembezci/Siber-Adimlar-Cybersecurity-Awareness-Project) — A research-driven digital safety initiative designed to improve cybersecurity awareness among young women in Türkiye. Led the project from audience research and behavioral analysis to digital learning experience design, multi-channel awareness campaigns, and impact measurement.
+
+[View Project Presentation (PDF)](https://github.com/irembezci/Siber-Adimlar-Cybersecurity-Awareness-Project/blob/main/Siber-Ad%C4%B1mlar-Final-Presentation.pdf)
+
+[View all Cybersecurity Awareness projects →](https://github.com/irembezci/Security-Research-And-Projects/tree/main)
